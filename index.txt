@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car Info Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🚗 Car Info Hub</h1>
+    <p>Mahindra & Tata Cars</p>
+  </header>
+
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search car model...">
+    
+    <select id="companyFilter">
+      <option value="all">All Companies</option>
+      <option value="Mahindra">Mahindra</option>
+      <option value="Tata">Tata</option>
+    </select>
+  </section>
+
+  <section id="carList" class="car-list"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
